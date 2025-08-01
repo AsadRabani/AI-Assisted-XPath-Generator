@@ -1,5 +1,5 @@
 export async function callGeminiAPI(filteredHTML) {
- const API_KEY = "AIzaSyAV13golJki8fb9BUTq8wrdji8d5FSgfg4"; // Replace this with your actual key
+ const API_KEY = "asdgdshfjgykrhdsafasfaeg"; // Replace this with your actual key
 
   const response = await fetch(
     `https://generativelanguage.googleapis.com/v1/models/gemini-2.0-flash-lite:generateContent?key=${API_KEY}`,
